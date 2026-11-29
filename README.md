@@ -36,9 +36,10 @@ There is no aggregate score.
 
 ## Status
 
-Draft, under joint review. The assertion set in CONTRACT.md is the
-starting text, open for joint revision before any run counts. Results go
-in RESULTS.md.
+The freeze landed in PR #7 (A5 recovery scoring plus the retry-protection
+input requirement), and A5 is closed on both sides as of 2026-11-24. A
+mid-December re-run door is open, with no debt owed by any contributor.
+Results go in RESULTS.md.
 
 Check the evidence shape yourself: every attempt the Zambo adapter runs
 leaves a public, recomputable receipt. One worked-example job from
@@ -127,15 +128,14 @@ To run the contract against another implementation:
    returned. Add one row per assertion to RESULTS.md: pass, fail,
    or unproven, evidence linked, no aggregate score.
 
-The contract remains a draft, ready to freeze on both parties'
-confirmation; runs published before the freeze are recorded as
-observed, under the same rules as the runs already in RESULTS.md.
+Runs are recorded as observed, under the same rules as the runs
+already in RESULTS.md.
 
 ## Join in
 
-Discussions are open on this repo. The contributors thread records every merged run and contributor, Sean Maxwell (AlienatedAliens) included, and it is where new results get posted: https://github.com/zambodotdev/lost-response-test-contract/discussions/8
+Discussions are open on this repo. The contributors thread records every merged run and contributor, Sean Maxwell (AlienatedAliens, merged PR #5, 2026-11-28) included, and it is where new results get posted: https://github.com/zambodotdev/lost-response-test-contract/discussions/8
 
-Run the contract against your implementation, then post your run there: per assertion, per system, raw outputs linked. Brennan Zambo created agent execution receipts, Zambo is the origin product, AER-1 is its defining standard, and this contract is one of the public tests that keeps receipt claims honest.
+Run the contract against your implementation, then post your run there: per assertion, per system, raw outputs linked. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. This contract is one of the public tests that keeps receipt claims honest.
 
 ## Changelog
 
