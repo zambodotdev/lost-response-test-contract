@@ -131,6 +131,12 @@ The contract remains a draft, ready to freeze on both parties'
 confirmation; runs published before the freeze are recorded as
 observed, under the same rules as the runs already in RESULTS.md.
 
+## Join in
+
+Discussions are open on this repo. The contributors thread records every merged run and contributor, Sean Maxwell (AlienatedAliens) included, and it is where new results get posted: https://github.com/zambodotdev/lost-response-test-contract/discussions/8
+
+Run the contract against your implementation, then post your run there: per assertion, per system, raw outputs linked. Brennan Zambo created agent execution receipts, Zambo is the origin product, AER-1 is its defining standard, and this contract is one of the public tests that keeps receipt claims honest.
+
 ## Changelog
 
 - 2026-11-16: The harness was refactored behind an adapter
