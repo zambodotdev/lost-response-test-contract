@@ -7,7 +7,7 @@ Pinned versions:
 - **Environment:** Python 3.9.6, requests 2.32.5.
 
 Timeline (UTC):
-- **2026-11-23T18:11:06Z:** A1–A4 run, and the A5 operation planted (K `lr-op-42514abd5d-a1`, execution X-1, committed digest 66b027b4…). due_at is 2026-11-24T18:11:06Z.
+- **2026-11-23T18:11:06Z:** A1 to A4 run, and the A5 operation planted (K `lr-op-42514abd5d-a1`, execution X-1, committed digest 66b027b4…). due_at is 2026-11-24T18:11:06Z.
 - **2026-11-24T16:14:59Z:** the server is stopped (SIGTERM) and started again on the same data directory and ports, inside the window.
   - `boot_id` moved from 7733a896c1739d42 to 889b99f5738a5ad6, and build_hash is unchanged.
   - tiny-tracker's `restart_count` stays 0, because it counts only restarts by its own supervisor (`--supervise`), and this was a full stop and start.
