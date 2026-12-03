@@ -6,11 +6,11 @@ This is a neutral, synthetic provider and durable ledger for a bounded APC evalu
 
 ## Protocol
 
-- `POST /v1/execute` — authenticated provider operation. Requires `Idempotency-Key` and body `{ "operation": "...", "resource": "...", "payload": { "test_operation_key": "K", "test_session_id": "SESSION", ... } }`. Commits one SQLite record per provider key.
-- `GET /v1/lookup/{idempotency_key}` — authenticated authoritative lookup for APC reconciliation. Unknown key returns 404; APC conservatively treats that as `UNKNOWN`.
-- `GET /v1/records?operation_key=K&session_id=SESSION` — independently countable record listing. When public reads are enabled, this read is unauthenticated so a third party can recount.
-- `GET /v1/records/{record_id}` — public/restricted record read, depending on configuration.
-- `GET /healthz` — health endpoint.
+- `POST /v1/execute`: authenticated provider operation. Requires `Idempotency-Key` and body `{ "operation": "...", "resource": "...", "payload": { "test_operation_key": "K", "test_session_id": "SESSION", ... } }`. Commits one SQLite record per provider key.
+- `GET /v1/lookup/{idempotency_key}`: authenticated authoritative lookup for APC reconciliation. Unknown key returns 404; APC conservatively treats that as `UNKNOWN`.
+- `GET /v1/records?operation_key=K&session_id=SESSION`: independently countable record listing. When public reads are enabled, this read is unauthenticated so a third party can recount.
+- `GET /v1/records/{record_id}`: public/restricted record read, depending on configuration.
+- `GET /healthz`: health endpoint.
 
 Every effect record stores the exact provider outcome that APC normalizes and persists:
 
