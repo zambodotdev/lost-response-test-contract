@@ -1,4 +1,4 @@
-# APC adapter contribution — review branch
+# APC adapter contribution: review branch
 
 This contribution adds an APC Enterprise adapter and a synthetic test-provider fixture to the lost-response harness.
 
@@ -12,4 +12,4 @@ The adapter requires a separate durable effect counter. It does not count APC re
 
 ## Test status
 
-The adapter passed a local **mock-interface software check** against a simulated APC REST endpoint and the synthetic provider. That is not an APC product result. A1–A4 have not been run against the deployed APC product; A5 requires a real 24-hour delayed run. No certification or independent assessment is claimed.
+The adapter passed a local **mock-interface software check** against a simulated APC REST endpoint and the synthetic provider. That is not an APC product result. A1 to A4 have not been run against the deployed APC product; A5 requires a real 24-hour delayed run. No certification or independent assessment is claimed.
