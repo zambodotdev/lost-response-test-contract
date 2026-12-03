@@ -2,7 +2,7 @@
 
 This directory contains a stdlib-only synthetic MCP Streamable HTTP server (`naive_mcp_provider.py`)
 used to evaluate **out-of-process proxy mediation** (`epistemic-guard mcp-http-proxy`) against the
-Lost-Response Test Contract (`A1`–`A5`) alongside an **unwrapped control run**.
+Lost-Response Test Contract (`A1` to `A5`) alongside an **unwrapped control run**.
 
 - **No built-in idempotency in the upstream server:** Every `POST /mcp` `create_ticket` call inserts
   a new SQLite row (`T-1`, `T-2`, ...). Running `lost_response.py` directly against `naive_mcp_provider.py`
