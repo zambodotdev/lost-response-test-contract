@@ -1,5 +1,7 @@
 # Lost-Response Test Contract
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 A neutral, shared test contract for one narrow failure case in agent-to-tool
 systems: a mutating tool call commits its external effect, the response is
 lost before the caller receives it, and the caller retries.
