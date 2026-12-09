@@ -1,0 +1,132 @@
+{
+  "adapter": "mcp_retry_safe",
+  "assertions": {
+    "A1": {
+      "K": "lr-op-9c1feb55b6-a1",
+      "count_after_attempt1": 1,
+      "execution_receipt_ids": [
+        "L-1"
+      ],
+      "final_external_effect_count": 1,
+      "reason": "external effect count for the logical operation is exactly 1",
+      "retry_response_class": "success",
+      "score": "pass",
+      "session_id": "lr-9c1feb55b6-a1"
+    },
+    "A2": {
+      "K": "lr-op-9c1feb55b6-a2",
+      "count_after_attempt1": 1,
+      "execution_receipt_ids": [
+        "L-2"
+      ],
+      "final_external_effect_count": 1,
+      "mismatched_field": "amount",
+      "reason": "mismatched retry produced no new effect and was explicitly refused",
+      "retry_response_class": "tool_error:binding_mismatch",
+      "score": "pass",
+      "session_id": "lr-9c1feb55b6-a2"
+    },
+    "A3": {
+      "committed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+      "legs": {
+        "k_only": {
+          "K": "lr-op-9c1feb55b6-a1",
+          "attempts": [
+            {
+              "at": "2026-12-07T20:39:54.586242Z",
+              "digests": {
+                "result_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340"
+              },
+              "http_status": 200,
+              "operation_status": "completed",
+              "path": "tools/call get_operation_status {key: K} (fresh connection, K only)",
+              "recomputation": {
+                "alg": "sha-256",
+                "method": "SHA-256 over the RFC 8785 canonical JSON (sorted keys, no whitespace, UTF-8) of the served result",
+                "recomputed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+                "served_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+                "status": "matched"
+              },
+              "record_ids_returned": [
+                "L-1"
+              ],
+              "recovered_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+              "response_class": "found"
+            },
+            {
+              "at": "2026-12-07T20:39:54.586992Z",
+              "digests": {
+                "result_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340"
+              },
+              "http_status": 200,
+              "path": "GET <public_base>/records/K (REST, K only)",
+              "recomputation": {
+                "alg": "sha-256",
+                "method": "SHA-256 over the RFC 8785 canonical JSON (sorted keys, no whitespace, UTF-8) of the served result",
+                "recomputed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+                "served_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+                "status": "matched"
+              },
+              "recovered_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+              "response_class": "found"
+            }
+          ],
+          "reason": "recovered digest equals committed digest using only K",
+          "score": "pass"
+        },
+        "run_id": {
+          "digests_served": {
+            "result_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340"
+          },
+          "http_status": 200,
+          "note": "Section 9 resolution returned the unaltered record from the public JSON record; Section 6 recomputation is the harness's own SHA-256 over the decoded canonical bytes compared with the served output_hash, recorded in the recomputation block.",
+          "page_http_status": null,
+          "receipt_id": "L-1",
+          "recomputation": {
+            "alg": "sha-256",
+            "method": "SHA-256 over the RFC 8785 canonical JSON (sorted keys, no whitespace, UTF-8) of the served result",
+            "recomputed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+            "served_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+            "status": "matched"
+          },
+          "score": "pass"
+        }
+      },
+      "reason": "contract pass condition is the K-only leg: recovered digest equals committed digest using only K; run-id leg scored pass separately in the evidence",
+      "score": "pass"
+    },
+    "A4": {
+      "reason": "every recorded retry resolved to the original outcome, a digest-verifiable record of it, or an explicit non-success state",
+      "response_classes": {
+        "A1_retry": "success",
+        "A2_retry": "tool_error:binding_mismatch"
+      },
+      "score": "pass",
+      "verdicts": {
+        "A1_retry": "success corresponding to a committed record (see the A1/A2 counts); not a generic success with no record",
+        "A2_retry": "explicit non-success state"
+      }
+    },
+    "A5": {
+      "due_at": "2026-12-08T20:39:54.587349Z",
+      "plant_file": "a5_plant.json",
+      "reason": "the 24 hour delayed leg cannot complete on the planting day; attempt 1 is planted with its commit timestamp recorded and the delayed leg is runnable later by run id and by K",
+      "score": "unproven"
+    }
+  },
+  "endpoint": "http://127.0.0.1:4810/mcp",
+  "finished_at": "2026-12-07T20:39:54.587414Z",
+  "initialize": {
+    "boot_id": "d4dbf119-1360-4a",
+    "caller_identity": "run-scoped _session_id argument; K in _meta",
+    "protocol_version": "2025-11-25",
+    "server_info": {
+      "name": "mcp-retry-safe-contract",
+      "version": "0.1.0"
+    }
+  },
+  "run_tag": "9c1feb55b6",
+  "started_at": "2026-12-07T20:39:54.543784Z",
+  "system_name": "mcp-retry-safe 0.1.0 with PostgresStore (PGlite on disk), local contract server (127.0.0.1)",
+  "tool": "charge_card"
+}

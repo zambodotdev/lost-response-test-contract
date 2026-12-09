@@ -1,0 +1,59 @@
+{
+  "build": {
+    "package": "mcp-retry-safe@0.1.0 (local build)",
+    "server": "contract/server.ts in the mcp-retry-safe repository",
+    "start_command": "npm run build && PORT=4810 DATA_DIR=contract/.data node contract/server.ts",
+    "store": "PostgresStore on PGlite with a data directory; retention 72 h"
+  },
+  "handshake": {
+    "request": {
+      "id": "c38bad6b-5e7f-4f04-873e-5d4d04c0bc78",
+      "jsonrpc": "2.0",
+      "method": "initialize",
+      "params": {
+        "capabilities": {},
+        "clientInfo": {
+          "name": "lost-response-harness",
+          "version": "1"
+        },
+        "protocolVersion": "2025-11-25"
+      }
+    },
+    "response": {
+      "id": "c38bad6b-5e7f-4f04-873e-5d4d04c0bc78",
+      "jsonrpc": "2.0",
+      "result": {
+        "capabilities": {
+          "tools": {
+            "listChanged": true
+          }
+        },
+        "protocolVersion": "2025-11-25",
+        "serverInfo": {
+          "name": "mcp-retry-safe-contract",
+          "version": "0.1.0"
+        }
+      }
+    },
+    "transport": {
+      "content_length": 215,
+      "content_type": "application/json",
+      "elapsed_ms": 15.8,
+      "http_status": 200,
+      "jsonrpc_id_sent": "c38bad6b-5e7f-4f04-873e-5d4d04c0bc78",
+      "method": "initialize",
+      "sent_at": "2026-12-07T20:39:21.374501Z"
+    }
+  },
+  "health": {
+    "body": {
+      "boot_id": "43828054-c317-4e",
+      "booted_at": "2026-12-07T20:39:18.371Z",
+      "data_dir": "<run-root>/defect-data",
+      "defect": "unprotected",
+      "retention_ms": 259200000
+    },
+    "fetched_at": "2026-12-07T20:39:21.375142Z",
+    "http_status": 200
+  }
+}

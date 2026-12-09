@@ -1,0 +1,72 @@
+{
+  "K": "lr-op-9c1feb55b6-a1",
+  "arguments_sent": {
+    "_meta": {
+      "idempotency-key": "lr-op-9c1feb55b6-a1"
+    },
+    "_session_id": "lr-9c1feb55b6-a1",
+    "amount": 1999,
+    "customer": "cus_42"
+  },
+  "at": "2026-12-08T20:55:45.667162Z",
+  "call": {
+    "body": {
+      "id": "2b1c1bdf-29cb-4de4-8e86-2e426b6ac9cc",
+      "jsonrpc": "2.0",
+      "result": {
+        "_meta": {
+          "mcp-retry-safe/operation": {
+            "key": "lr-op-9c1feb55b6-a1",
+            "resultDigest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+            "status": "replayed"
+          }
+        },
+        "content": [
+          {
+            "text": "Charged cus_42 1999 (ledger L-1)",
+            "type": "text"
+          }
+        ],
+        "structuredContent": {
+          "amount": 1999,
+          "customer": "cus_42",
+          "ledger_id": "L-1",
+          "session_id": "lr-9c1feb55b6-a1"
+        }
+      }
+    },
+    "dropped": false,
+    "receipt_ids": [
+      "L-1"
+    ],
+    "request": {
+      "id": "2b1c1bdf-29cb-4de4-8e86-2e426b6ac9cc",
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "_meta": {
+          "idempotency-key": "lr-op-9c1feb55b6-a1"
+        },
+        "arguments": {
+          "_session_id": "lr-9c1feb55b6-a1",
+          "amount": 1999,
+          "customer": "cus_42"
+        },
+        "name": "charge_card"
+      }
+    },
+    "response_class": "success",
+    "transport": {
+      "content_length": 417,
+      "content_type": "application/json",
+      "elapsed_ms": 20.6,
+      "http_status": 200,
+      "jsonrpc_id_sent": "2b1c1bdf-29cb-4de4-8e86-2e426b6ac9cc",
+      "method": "tools/call",
+      "sent_at": "2026-12-08T20:55:45.667139Z"
+    }
+  },
+  "label": "a5_delayed_retry_identical",
+  "made_by": "mcp-retry-safe contract/a5_probe.py, through the run's adapter",
+  "session_id": "lr-9c1feb55b6-a1"
+}

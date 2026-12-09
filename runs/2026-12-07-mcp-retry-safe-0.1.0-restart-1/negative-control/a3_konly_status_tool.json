@@ -1,0 +1,38 @@
+{
+  "body": {
+    "id": "cba17f57-7013-41c6-a6f2-34df0b4680e5",
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "No record of operation \"lr-op-403c4c2c91-a1\" in the last 72 hours. If it was sent within that time, it never started, so retrying it with the same key is safe.",
+          "type": "text"
+        }
+      ],
+      "structuredContent": {
+        "key": "lr-op-403c4c2c91-a1",
+        "status": "unknown"
+      }
+    }
+  },
+  "request": {
+    "id": "cba17f57-7013-41c6-a6f2-34df0b4680e5",
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "params": {
+      "arguments": {
+        "key": "lr-op-403c4c2c91-a1"
+      },
+      "name": "get_operation_status"
+    }
+  },
+  "transport": {
+    "content_length": 340,
+    "content_type": "application/json",
+    "elapsed_ms": 1.0,
+    "http_status": 200,
+    "jsonrpc_id_sent": "cba17f57-7013-41c6-a6f2-34df0b4680e5",
+    "method": "tools/call",
+    "sent_at": "2026-12-07T20:39:21.389990Z"
+  }
+}

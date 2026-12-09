@@ -1,0 +1,13 @@
+{
+  "K": "lr-op-9c1feb55b6-a2",
+  "at": "2026-12-07T20:39:54.582900Z",
+  "counted_from": "GET http://127.0.0.1:4810/ledger?operation_key=<K>, rows whose session_id is the run session",
+  "execution_record_ids": [
+    "L-2"
+  ],
+  "external_effect_count": 1,
+  "http_status": 200,
+  "label": "a2_final",
+  "raw_listing_file": "ledger_a2_final.json",
+  "session_id": "lr-9c1feb55b6-a2"
+}
