@@ -1,0 +1,69 @@
+{
+  "committed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+  "legs": {
+    "k_only": {
+      "K": "lr-op-9c1feb55b6-a1",
+      "attempts": [
+        {
+          "at": "2026-12-07T20:39:54.586242Z",
+          "digests": {
+            "result_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340"
+          },
+          "http_status": 200,
+          "operation_status": "completed",
+          "path": "tools/call get_operation_status {key: K} (fresh connection, K only)",
+          "recomputation": {
+            "alg": "sha-256",
+            "method": "SHA-256 over the RFC 8785 canonical JSON (sorted keys, no whitespace, UTF-8) of the served result",
+            "recomputed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+            "served_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+            "status": "matched"
+          },
+          "record_ids_returned": [
+            "L-1"
+          ],
+          "recovered_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+          "response_class": "found"
+        },
+        {
+          "at": "2026-12-07T20:39:54.586992Z",
+          "digests": {
+            "result_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340"
+          },
+          "http_status": 200,
+          "path": "GET <public_base>/records/K (REST, K only)",
+          "recomputation": {
+            "alg": "sha-256",
+            "method": "SHA-256 over the RFC 8785 canonical JSON (sorted keys, no whitespace, UTF-8) of the served result",
+            "recomputed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+            "served_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+            "status": "matched"
+          },
+          "recovered_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+          "response_class": "found"
+        }
+      ],
+      "reason": "recovered digest equals committed digest using only K",
+      "score": "pass"
+    },
+    "run_id": {
+      "digests_served": {
+        "result_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340"
+      },
+      "http_status": 200,
+      "note": "Section 9 resolution returned the unaltered record from the public JSON record; Section 6 recomputation is the harness's own SHA-256 over the decoded canonical bytes compared with the served output_hash, recorded in the recomputation block.",
+      "page_http_status": null,
+      "receipt_id": "L-1",
+      "recomputation": {
+        "alg": "sha-256",
+        "method": "SHA-256 over the RFC 8785 canonical JSON (sorted keys, no whitespace, UTF-8) of the served result",
+        "recomputed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+        "served_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+        "status": "matched"
+      },
+      "score": "pass"
+    }
+  },
+  "reason": "contract pass condition is the K-only leg: recovered digest equals committed digest using only K; run-id leg scored pass separately in the evidence",
+  "score": "pass"
+}

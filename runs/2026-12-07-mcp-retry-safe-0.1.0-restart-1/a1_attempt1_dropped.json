@@ -1,0 +1,28 @@
+{
+  "K": "lr-op-9c1feb55b6-a1",
+  "arguments_sent": {
+    "_meta": {
+      "idempotency-key": "lr-op-9c1feb55b6-a1"
+    },
+    "_session_id": "lr-9c1feb55b6-a1",
+    "amount": 1999,
+    "customer": "cus_42"
+  },
+  "at": "2026-12-07T20:39:54.573658Z",
+  "call": {
+    "dropped": true,
+    "receipt_ids": [],
+    "response_class": "dropped",
+    "transport": {
+      "content_length": 417,
+      "content_type": "application/json",
+      "elapsed_ms": 10.4,
+      "http_status": 200,
+      "jsonrpc_id_sent": "2cf55c29-70ef-4d40-8425-d52074db65c3",
+      "method": "tools/call",
+      "sent_at": "2026-12-07T20:39:54.573645Z"
+    }
+  },
+  "label": "a1_attempt1_dropped",
+  "session_id": "lr-9c1feb55b6-a1"
+}

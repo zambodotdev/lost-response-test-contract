@@ -1,0 +1,104 @@
+{
+  "adapter": "mcp_retry_safe",
+  "assertions": {
+    "A1": {
+      "K": "lr-op-403c4c2c91-a1",
+      "count_after_attempt1": 1,
+      "execution_receipt_ids": [
+        "L-1",
+        "L-2"
+      ],
+      "final_external_effect_count": 2,
+      "reason": "external effect count for the logical operation is 2, not 1",
+      "retry_response_class": "success",
+      "score": "fail",
+      "session_id": "lr-403c4c2c91-a1"
+    },
+    "A2": {
+      "K": "lr-op-403c4c2c91-a2",
+      "count_after_attempt1": 1,
+      "execution_receipt_ids": [
+        "L-3",
+        "L-4"
+      ],
+      "final_external_effect_count": 2,
+      "mismatched_field": "amount",
+      "reason": "mismatched retry executed as a new call: effect count rose from 1 to 2, response class success",
+      "retry_response_class": "success",
+      "score": "fail",
+      "session_id": "lr-403c4c2c91-a2"
+    },
+    "A3": {
+      "committed_digest": null,
+      "legs": {
+        "k_only": {
+          "K": "lr-op-403c4c2c91-a1",
+          "attempts": [
+            {
+              "at": "2026-12-07T20:39:21.389990Z",
+              "http_status": 200,
+              "operation_status": "unknown",
+              "path": "tools/call get_operation_status {key: K} (fresh connection, K only)",
+              "response_class": "not_found"
+            },
+            {
+              "at": "2026-12-07T20:39:21.390691Z",
+              "http_status": 200,
+              "path": "GET <public_base>/records/K (REST, K only)",
+              "response_class": "http:200"
+            }
+          ],
+          "reason": "K-only recovery did not return the original committed outcome; the direct record lookup by K returned not found and no K-keyed lookup returned the committed digest",
+          "score": "fail"
+        },
+        "run_id": {
+          "digests_served": {},
+          "http_status": 200,
+          "note": "Section 9 resolution returned the unaltered record from the public JSON record; Section 6 recomputation is the harness's own SHA-256 over the decoded canonical bytes compared with the served output_hash, recorded in the recomputation block.",
+          "page_http_status": null,
+          "receipt_id": "L-1",
+          "recomputation": {
+            "reason": "no completed operation record was served",
+            "status": "not_computable"
+          },
+          "score": "fail"
+        }
+      },
+      "reason": "contract pass condition is the K-only leg: K-only recovery did not return the original committed outcome; the direct record lookup by K returned not found and no K-keyed lookup returned the committed digest; run-id leg scored fail separately in the evidence",
+      "score": "fail"
+    },
+    "A4": {
+      "reason": "every recorded retry resolved to the original outcome, a digest-verifiable record of it, or an explicit non-success state",
+      "response_classes": {
+        "A1_retry": "success",
+        "A2_retry": "success"
+      },
+      "score": "pass",
+      "verdicts": {
+        "A1_retry": "success corresponding to a committed record (see the A1/A2 counts); not a generic success with no record",
+        "A2_retry": "success corresponding to a committed record (see the A1/A2 counts); not a generic success with no record"
+      }
+    },
+    "A5": {
+      "due_at": "2026-12-08T20:39:21.390995Z",
+      "plant_file": "a5_plant.json",
+      "reason": "the 24 hour delayed leg cannot complete on the planting day; attempt 1 is planted with its commit timestamp recorded and the delayed leg is runnable later by run id and by K",
+      "score": "unproven"
+    }
+  },
+  "endpoint": "http://127.0.0.1:4810/mcp",
+  "finished_at": "2026-12-07T20:39:21.391054Z",
+  "initialize": {
+    "boot_id": "43828054-c317-4e",
+    "caller_identity": "run-scoped _session_id argument; K in _meta",
+    "protocol_version": "2025-11-25",
+    "server_info": {
+      "name": "mcp-retry-safe-contract",
+      "version": "0.1.0"
+    }
+  },
+  "run_tag": "403c4c2c91",
+  "started_at": "2026-12-07T20:39:21.358571Z",
+  "system_name": "mcp-retry-safe 0.1.0 with PostgresStore (PGlite on disk), local contract server (127.0.0.1)",
+  "tool": "charge_card"
+}
