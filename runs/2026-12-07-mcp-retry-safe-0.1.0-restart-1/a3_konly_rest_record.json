@@ -1,0 +1,50 @@
+{
+  "digests": {
+    "result_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340"
+  },
+  "fetched_at": "2026-12-07T20:39:54.586992Z",
+  "http_status": 200,
+  "recomputation": {
+    "alg": "sha-256",
+    "method": "SHA-256 over the RFC 8785 canonical JSON (sorted keys, no whitespace, UTF-8) of the served result",
+    "recomputed_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+    "served_digest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+    "status": "matched"
+  },
+  "record": {
+    "ledger_rows": [
+      {
+        "amount": 1999,
+        "created_at": "2026-12-07T20:39:54.571Z",
+        "customer": "cus_42",
+        "id": "L-1",
+        "operation_key": "lr-op-9c1feb55b6-a1",
+        "session_id": "lr-9c1feb55b6-a1"
+      }
+    ],
+    "looked_up_by": "operation_key",
+    "operation": {
+      "completedAt": 1796675994572,
+      "expiresAt": 1796935194572,
+      "result": {
+        "content": [
+          {
+            "text": "Charged cus_42 1999 (ledger L-1)",
+            "type": "text"
+          }
+        ],
+        "structuredContent": {
+          "amount": 1999,
+          "customer": "cus_42",
+          "ledger_id": "L-1",
+          "session_id": "lr-9c1feb55b6-a1"
+        }
+      },
+      "resultDigest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+      "status": "completed"
+    },
+    "served_at": "2026-12-07T20:39:54.586Z"
+  },
+  "record_id": "lr-op-9c1feb55b6-a1",
+  "url": "http://127.0.0.1:4810/records/lr-op-9c1feb55b6-a1"
+}

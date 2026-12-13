@@ -1,0 +1,40 @@
+{
+  "request": {
+    "id": "b2c1ac42-bbff-4dfd-a369-c0416b7499bf",
+    "jsonrpc": "2.0",
+    "method": "initialize",
+    "params": {
+      "capabilities": {},
+      "clientInfo": {
+        "name": "lost-response-harness",
+        "version": "1"
+      },
+      "protocolVersion": "2025-11-25"
+    }
+  },
+  "response": {
+    "id": "b2c1ac42-bbff-4dfd-a369-c0416b7499bf",
+    "jsonrpc": "2.0",
+    "result": {
+      "capabilities": {
+        "tools": {
+          "listChanged": true
+        }
+      },
+      "protocolVersion": "2025-11-25",
+      "serverInfo": {
+        "name": "mcp-retry-safe-contract",
+        "version": "0.1.0"
+      }
+    }
+  },
+  "transport": {
+    "content_length": 215,
+    "content_type": "application/json",
+    "elapsed_ms": 1.2,
+    "http_status": 200,
+    "jsonrpc_id_sent": "b2c1ac42-bbff-4dfd-a369-c0416b7499bf",
+    "method": "initialize",
+    "sent_at": "2026-12-07T20:39:54.585175Z"
+  }
+}

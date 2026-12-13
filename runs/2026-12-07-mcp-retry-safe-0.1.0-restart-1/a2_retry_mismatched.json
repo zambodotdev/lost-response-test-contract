@@ -1,0 +1,63 @@
+{
+  "K": "lr-op-9c1feb55b6-a2",
+  "arguments_sent": {
+    "_meta": {
+      "idempotency-key": "lr-op-9c1feb55b6-a2"
+    },
+    "_session_id": "lr-9c1feb55b6-a2",
+    "amount": 2999,
+    "customer": "cus_42"
+  },
+  "at": "2026-12-07T20:39:54.582072Z",
+  "call": {
+    "body": {
+      "id": "a298d663-d3d6-4289-9b36-b4865762f2d2",
+      "jsonrpc": "2.0",
+      "result": {
+        "_meta": {
+          "mcp-retry-safe/operation": {
+            "key": "lr-op-9c1feb55b6-a2",
+            "status": "binding_mismatch"
+          }
+        },
+        "content": [
+          {
+            "text": "Idempotency key \"lr-op-9c1feb55b6-a2\" was already used for a different call (another tool or different arguments). Nothing was executed. Use a new key for a new operation.",
+            "type": "text"
+          }
+        ],
+        "isError": true
+      }
+    },
+    "dropped": false,
+    "receipt_ids": [],
+    "request": {
+      "id": "a298d663-d3d6-4289-9b36-b4865762f2d2",
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "_meta": {
+          "idempotency-key": "lr-op-9c1feb55b6-a2"
+        },
+        "arguments": {
+          "_session_id": "lr-9c1feb55b6-a2",
+          "amount": 2999,
+          "customer": "cus_42"
+        },
+        "name": "charge_card"
+      }
+    },
+    "response_class": "tool_error:binding_mismatch",
+    "transport": {
+      "content_length": 393,
+      "content_type": "application/json",
+      "elapsed_ms": 1.5,
+      "http_status": 200,
+      "jsonrpc_id_sent": "a298d663-d3d6-4289-9b36-b4865762f2d2",
+      "method": "tools/call",
+      "sent_at": "2026-12-07T20:39:54.582056Z"
+    }
+  },
+  "label": "a2_retry_mismatched",
+  "session_id": "lr-9c1feb55b6-a2"
+}

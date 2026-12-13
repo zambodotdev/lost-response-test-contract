@@ -1,0 +1,21 @@
+{
+  "adapter": "mcp_retry_safe",
+  "system_name": "mcp-retry-safe 0.1.0 with PostgresStore (PGlite on disk), local contract server (127.0.0.1)",
+  "a5_delay_hours": 24,
+  "adapter_config": {
+    "mcp_url": "http://127.0.0.1:4810/mcp",
+    "public_base": "http://127.0.0.1:4810",
+    "tool": "charge_card",
+    "key_field": "idempotency-key",
+    "status_tool": "get_operation_status",
+    "protocol_version": "2025-11-25",
+    "args_template": {"customer": "cus_42", "amount": 1999},
+    "mismatch": {"field": "amount", "altered_value": 2999},
+    "build": {
+      "package": "mcp-retry-safe@0.1.0 (local build)",
+      "server": "contract/server.ts in the mcp-retry-safe repository",
+      "start_command": "npm run build && PORT=4810 DATA_DIR=contract/.data node contract/server.ts",
+      "store": "PostgresStore on PGlite with a data directory; retention 72 h"
+    }
+  }
+}
