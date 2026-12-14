@@ -1,0 +1,28 @@
+{
+  "effects_db": "<run-root>/state/control/effects.sqlite",
+  "read_at": "2026-12-10T13:26:55.286486Z",
+  "rows": [
+    {
+      "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-ed20eaefc0-a1\",\"operation_key\":\"lr-op-ed20eaefc0-a1\",\"session\":\"lr-ed20eaefc0-a1\"}",
+      "build": "no-c4a-control",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-10T13:26:55.261499Z",
+      "operation_key": "lr-op-ed20eaefc0-a1",
+      "result_canonical": "{\"amount\":40,\"committed_at\":\"2026-12-10T13:26:55.261499Z\",\"entry_id\":\"row-1\",\"memo\":\"lost-response probe lr-op-ed20eaefc0-a1\",\"operation_key\":\"lr-op-ed20eaefc0-a1\",\"session\":\"lr-ed20eaefc0-a1\"}",
+      "result_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920",
+      "row_id": 1,
+      "session": "lr-ed20eaefc0-a1"
+    },
+    {
+      "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-ed20eaefc0-a1\",\"operation_key\":\"lr-op-ed20eaefc0-a1\",\"session\":\"lr-ed20eaefc0-a1\"}",
+      "build": "no-c4a-control",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-10T13:26:55.278482Z",
+      "operation_key": "lr-op-ed20eaefc0-a1",
+      "result_canonical": "{\"amount\":40,\"committed_at\":\"2026-12-10T13:26:55.278482Z\",\"entry_id\":\"row-2\",\"memo\":\"lost-response probe lr-op-ed20eaefc0-a1\",\"operation_key\":\"lr-op-ed20eaefc0-a1\",\"session\":\"lr-ed20eaefc0-a1\"}",
+      "result_digest": "b066722353cfa4a2a22ee11f01c60ca84c6d16c4d633adf76eb8d849e1fe8487",
+      "row_id": 2,
+      "session": "lr-ed20eaefc0-a1"
+    }
+  ]
+}

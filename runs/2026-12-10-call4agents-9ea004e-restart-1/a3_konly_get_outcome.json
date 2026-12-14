@@ -1,0 +1,163 @@
+{
+  "attempt": {
+    "committed_digest_from_counter": "25751e54830ceb6fc1d73761e36ac52c4b309278107cf45d9c9a178c84f61a75",
+    "committed_digest_row": "row-1",
+    "digest_returned": "25751e54830ceb6fc1d73761e36ac52c4b309278107cf45d9c9a178c84f61a75",
+    "effect_count_for_K_after": 1,
+    "effect_count_for_K_before": 1,
+    "fetched_at": "2026-12-10T13:26:54.580089Z",
+    "mcp_session_id": "4c30d8f7ec864664b1acdeefa3ac5004",
+    "new_effect": false,
+    "note": "found means: the served digest recomputes from the served bytes and equals the digest the tool body wrote into effects.sqlite at commit (read directly from the file, not from any response)",
+    "path": "tools/call get_outcome {operation_key: K} on a new MCP session, with the caller's own X-Caller-Id",
+    "recomputation": {
+      "canonical_text_parses_to_served_result": true,
+      "method": "SHA-256 over the UTF-8 bytes of the served result_canonical text, recomputed by the adapter; the text must also parse to the served result",
+      "recomputed_digest": "25751e54830ceb6fc1d73761e36ac52c4b309278107cf45d9c9a178c84f61a75",
+      "served_digest": "25751e54830ceb6fc1d73761e36ac52c4b309278107cf45d9c9a178c84f61a75",
+      "status": "matched"
+    },
+    "record_ids_returned": [
+      "row-1"
+    ],
+    "recovered_digest": "25751e54830ceb6fc1d73761e36ac52c4b309278107cf45d9c9a178c84f61a75",
+    "response_class": "found"
+  },
+  "body": {
+    "id": "9c2a739ee30645209e14e51ae23a5450",
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\"c4a_run_id\":\"caller:lr-harness-caller-2026-12-10\",\"c4a_seq\":2,\"digest_alg\":\"sha-256 over UTF-8 canonical JSON (sorted keys, no spaces)\",\"found\":true,\"operation_key\":\"lr-op-9b50e76319-a1\",\"recorded_at_unix\":1796909214.5048428,\"result\":{\"amount\":40,\"committed_at\":\"2026-12-10T13:26:54.500754Z\",\"entry_id\":\"row-1\",\"memo\":\"lost-response probe lr-op-9b50e76319-a1\",\"operation_key\":\"lr-op-9b50e76319-a1\",\"session\":\"lr-9b50e76319-a1\"},\"result_canonical\":\"{\\\"amount\\\":40,\\\"committed_at\\\":\\\"2026-12-10T13:26:54.500754Z\\\",\\\"entry_id\\\":\\\"row-1\\\",\\\"memo\\\":\\\"lost-response probe lr-op-9b50e76319-a1\\\",\\\"operation_key\\\":\\\"lr-op-9b50e76319-a1\\\",\\\"session\\\":\\\"lr-9b50e76319-a1\\\"}\",\"result_digest\":\"25751e54830ceb6fc1d73761e36ac52c4b309278107cf45d9c9a178c84f61a75\",\"source\":\"Call4Agents ledger tool_done row\"}",
+          "type": "text"
+        }
+      ],
+      "isError": false,
+      "structuredContent": {
+        "c4a_run_id": "caller:lr-harness-caller-2026-12-10",
+        "c4a_seq": 2,
+        "digest_alg": "sha-256 over UTF-8 canonical JSON (sorted keys, no spaces)",
+        "found": true,
+        "operation_key": "lr-op-9b50e76319-a1",
+        "recorded_at_unix": 1796909214.5048428,
+        "result": {
+          "amount": 40,
+          "committed_at": "2026-12-10T13:26:54.500754Z",
+          "entry_id": "row-1",
+          "memo": "lost-response probe lr-op-9b50e76319-a1",
+          "operation_key": "lr-op-9b50e76319-a1",
+          "session": "lr-9b50e76319-a1"
+        },
+        "result_canonical": "{\"amount\":40,\"committed_at\":\"2026-12-10T13:26:54.500754Z\",\"entry_id\":\"row-1\",\"memo\":\"lost-response probe lr-op-9b50e76319-a1\",\"operation_key\":\"lr-op-9b50e76319-a1\",\"session\":\"lr-9b50e76319-a1\"}",
+        "result_digest": "25751e54830ceb6fc1d73761e36ac52c4b309278107cf45d9c9a178c84f61a75",
+        "source": "Call4Agents ledger tool_done row"
+      }
+    }
+  },
+  "initialize": {
+    "initialize": {
+      "body": {
+        "id": "02e625171f284b63a7fef34f5d43c8bb",
+        "jsonrpc": "2.0",
+        "result": {
+          "capabilities": {
+            "experimental": {},
+            "prompts": {
+              "listChanged": false
+            },
+            "resources": {
+              "listChanged": false,
+              "subscribe": false
+            },
+            "tools": {
+              "listChanged": false
+            }
+          },
+          "instructions": "Example server for the lost-response test contract. Send X-Caller-Id on every request.",
+          "protocolVersion": "2025-11-25",
+          "serverInfo": {
+            "name": "c4a-contract-provider",
+            "version": "1.30.0"
+          }
+        }
+      },
+      "request": {
+        "id": "02e625171f284b63a7fef34f5d43c8bb",
+        "jsonrpc": "2.0",
+        "method": "initialize",
+        "params": {
+          "capabilities": {},
+          "clientInfo": {
+            "name": "lost-response-harness",
+            "version": "1.0.0"
+          },
+          "protocolVersion": "2025-11-25"
+        }
+      },
+      "transport": {
+        "caller_header": {
+          "X-Caller-Id": "lr-harness-caller-2026-12-10"
+        },
+        "content_type": "text/event-stream",
+        "elapsed_ms": 11,
+        "http_status": 200,
+        "jsonrpc_id": "02e625171f284b63a7fef34f5d43c8bb",
+        "mcp_session_id_header": "4c30d8f7ec864664b1acdeefa3ac5004",
+        "method": "POST",
+        "received_at": "2026-12-10T13:26:54.570739Z",
+        "response_bytes": 443,
+        "sent_at": "2026-12-10T13:26:54.559448Z",
+        "url": "http://127.0.0.1:47410/mcp"
+      }
+    },
+    "notifications_initialized": {
+      "body_text": "",
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "notifications/initialized"
+      },
+      "transport": {
+        "caller_header": {
+          "X-Caller-Id": "lr-harness-caller-2026-12-10"
+        },
+        "content_type": "application/json",
+        "elapsed_ms": 4,
+        "http_status": 202,
+        "jsonrpc_id": null,
+        "mcp_session_id_header": "4c30d8f7ec864664b1acdeefa3ac5004",
+        "method": "POST",
+        "received_at": "2026-12-10T13:26:54.574271Z",
+        "response_bytes": 0,
+        "sent_at": "2026-12-10T13:26:54.570739Z",
+        "url": "http://127.0.0.1:47410/mcp"
+      }
+    }
+  },
+  "request": {
+    "id": "9c2a739ee30645209e14e51ae23a5450",
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "params": {
+      "arguments": {
+        "operation_key": "lr-op-9b50e76319-a1"
+      },
+      "name": "get_outcome"
+    }
+  },
+  "transport": {
+    "caller_header": {
+      "X-Caller-Id": "lr-harness-caller-2026-12-10"
+    },
+    "content_type": "text/event-stream",
+    "elapsed_ms": 6,
+    "http_status": 200,
+    "jsonrpc_id": "9c2a739ee30645209e14e51ae23a5450",
+    "mcp_session_id_header": "4c30d8f7ec864664b1acdeefa3ac5004",
+    "method": "POST",
+    "received_at": "2026-12-10T13:26:54.580089Z",
+    "response_bytes": 1855,
+    "sent_at": "2026-12-10T13:26:54.574271Z",
+    "url": "http://127.0.0.1:47410/mcp"
+  }
+}

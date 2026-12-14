@@ -1,0 +1,29 @@
+{
+  "K": "lr-op-9b50e76319-a1",
+  "at": "2026-12-11T14:24:43.210220Z",
+  "attributed_records": [
+    {
+      "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-9b50e76319-a1\",\"operation_key\":\"lr-op-9b50e76319-a1\",\"session\":\"lr-9b50e76319-a1\"}",
+      "build": "call4agents",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-10T13:26:54.500754Z",
+      "counted_as_execution": true,
+      "key_is_K": true,
+      "operation_key": "lr-op-9b50e76319-a1",
+      "record_id": "row-1",
+      "result_digest": "25751e54830ceb6fc1d73761e36ac52c4b309278107cf45d9c9a178c84f61a75",
+      "session": "lr-9b50e76319-a1",
+      "session_matches": true
+    }
+  ],
+  "effects_db": "<run-root>/state/c4a/effects.sqlite",
+  "execution_record_ids": [
+    "row-1"
+  ],
+  "external_effect_count": 1,
+  "label": "a5_delayed_after_identical",
+  "method": "SELECT * FROM effects WHERE operation_key = K on the external effect ledger effects.sqlite, read directly with sqlite3 in read-only mode (not through MCP, not through Call4Agents); each row whose session is the run-scoped session identity is one committed execution of record_entry for the operation",
+  "refusal_records": [],
+  "refusal_records_note": "the server writes no effects row for a refused call; Call4Agents refuses a KeyConflict before writing anything",
+  "session_id": "lr-9b50e76319-a1"
+}

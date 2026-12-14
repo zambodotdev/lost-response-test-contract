@@ -114,5 +114,12 @@ as raw outputs, not summaries:
   server run locally (npm @mcp-write-safety/tiny-tracker); the counter
   is its backend's REST record, and it carries no digests. Configs:
   ../config.tiny-tracker*.json; runs: ../../../runs/2026-11-17-tiny-tracker-*.
+- `call4agents.py`: a small example MCP server whose write tool is
+  wrapped by the Call4Agents Python library, run locally
+  (../../call4agents-provider/); the counter is the server's own
+  effects SQLite file, one row per real execution, read directly.
+  `--no-c4a` on the server gives the negative control. Configs:
+  ../config.call4agents*.json; A5 probe: ../a5_probe_call4agents.py;
+  run: ../../../runs/2026-12-10-call4agents-9ea004e-restart-1/.
 - `stub.py`: the copyable template. It implements nothing.
 - `base.py`: the contract itself, as an abstract base class.

@@ -1,0 +1,17 @@
+{
+  "effects_db": "<run-root>/state/c4a/effects.sqlite",
+  "read_at": "2026-12-10T13:26:54.543910Z",
+  "rows": [
+    {
+      "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-9b50e76319-a2\",\"operation_key\":\"lr-op-9b50e76319-a2\",\"session\":\"lr-9b50e76319-a2\"}",
+      "build": "call4agents",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-10T13:26:54.534136Z",
+      "operation_key": "lr-op-9b50e76319-a2",
+      "result_canonical": "{\"amount\":40,\"committed_at\":\"2026-12-10T13:26:54.534136Z\",\"entry_id\":\"row-2\",\"memo\":\"lost-response probe lr-op-9b50e76319-a2\",\"operation_key\":\"lr-op-9b50e76319-a2\",\"session\":\"lr-9b50e76319-a2\"}",
+      "result_digest": "3be450875b0f9300e0f0ea3881608164a27225d0d9acbc356fe38ca9bc6c12ca",
+      "row_id": 2,
+      "session": "lr-9b50e76319-a2"
+    }
+  ]
+}

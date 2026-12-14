@@ -1,0 +1,172 @@
+{
+  "adapter": "call4agents",
+  "adapter_version": "0.1.0",
+  "at": "2026-12-10T13:26:55.230648Z",
+  "build": {
+    "build": "no-c4a-control",
+    "call4agents": "c4a-wt-merge21 main 9ea004e (PYTHONPATH)",
+    "start_command": "PYTHONPATH=<call4agents checkout> python fixtures/call4agents-provider/c4a_provider.py --port 47411 --state-dir <run-root>/state/control --no-c4a"
+  },
+  "caller_identity": {
+    "X-Caller-Id": "lr-harness-caller-2026-12-10"
+  },
+  "effects_db": "<run-root>/state/control/effects.sqlite",
+  "initialize": {
+    "body": {
+      "id": "1565390a04fe4d76b2ffb4f7863f1657",
+      "jsonrpc": "2.0",
+      "result": {
+        "capabilities": {
+          "experimental": {},
+          "prompts": {
+            "listChanged": false
+          },
+          "resources": {
+            "listChanged": false,
+            "subscribe": false
+          },
+          "tools": {
+            "listChanged": false
+          }
+        },
+        "instructions": "Example server for the lost-response test contract. Send X-Caller-Id on every request.",
+        "protocolVersion": "2025-11-25",
+        "serverInfo": {
+          "name": "c4a-contract-provider",
+          "version": "1.30.0"
+        }
+      }
+    },
+    "request": {
+      "id": "1565390a04fe4d76b2ffb4f7863f1657",
+      "jsonrpc": "2.0",
+      "method": "initialize",
+      "params": {
+        "capabilities": {},
+        "clientInfo": {
+          "name": "lost-response-harness",
+          "version": "1.0.0"
+        },
+        "protocolVersion": "2025-11-25"
+      }
+    },
+    "transport": {
+      "caller_header": {
+        "X-Caller-Id": "lr-harness-caller-2026-12-10"
+      },
+      "content_type": "text/event-stream",
+      "elapsed_ms": 14,
+      "http_status": 200,
+      "jsonrpc_id": "1565390a04fe4d76b2ffb4f7863f1657",
+      "mcp_session_id_header": "a7411aec55d04c7a9efc0f9b06cd8b13",
+      "method": "POST",
+      "received_at": "2026-12-10T13:26:55.244482Z",
+      "response_bytes": 443,
+      "sent_at": "2026-12-10T13:26:55.230648Z",
+      "url": "http://127.0.0.1:47411/mcp"
+    }
+  },
+  "mcp_url": "http://127.0.0.1:47411/mcp",
+  "notifications_initialized": {
+    "body_text": "",
+    "request": {
+      "jsonrpc": "2.0",
+      "method": "notifications/initialized"
+    },
+    "transport": {
+      "caller_header": {
+        "X-Caller-Id": "lr-harness-caller-2026-12-10"
+      },
+      "content_type": "application/json",
+      "elapsed_ms": 4,
+      "http_status": 202,
+      "jsonrpc_id": null,
+      "mcp_session_id_header": "a7411aec55d04c7a9efc0f9b06cd8b13",
+      "method": "POST",
+      "received_at": "2026-12-10T13:26:55.248482Z",
+      "response_bytes": 0,
+      "sent_at": "2026-12-10T13:26:55.244482Z",
+      "url": "http://127.0.0.1:47411/mcp"
+    }
+  },
+  "tools_list": {
+    "body": {
+      "id": "d16b85e4b1724493a906953537e12631",
+      "jsonrpc": "2.0",
+      "result": {
+        "tools": [
+          {
+            "description": "Append one ledger entry. operation_key names the action: the same key with the same arguments returns the recorded result; the same key with other arguments is refused (binding_mismatch).",
+            "inputSchema": {
+              "properties": {
+                "amount": {
+                  "title": "Amount",
+                  "type": "integer"
+                },
+                "memo": {
+                  "title": "Memo",
+                  "type": "string"
+                },
+                "operation_key": {
+                  "title": "Operation Key",
+                  "type": "string"
+                },
+                "session": {
+                  "title": "Session",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "operation_key",
+                "session",
+                "amount",
+                "memo"
+              ],
+              "title": "record_entryArguments",
+              "type": "object"
+            },
+            "name": "record_entry"
+          },
+          {
+            "description": "Recover the recorded outcome of this caller's operation_key (result, canonical text, SHA-256 digest). Read-only.",
+            "inputSchema": {
+              "properties": {
+                "operation_key": {
+                  "title": "Operation Key",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "operation_key"
+              ],
+              "title": "get_outcomeArguments",
+              "type": "object"
+            },
+            "name": "get_outcome"
+          }
+        ]
+      }
+    },
+    "request": {
+      "id": "d16b85e4b1724493a906953537e12631",
+      "jsonrpc": "2.0",
+      "method": "tools/list",
+      "params": {}
+    },
+    "transport": {
+      "caller_header": {
+        "X-Caller-Id": "lr-harness-caller-2026-12-10"
+      },
+      "content_type": "text/event-stream",
+      "elapsed_ms": 6,
+      "http_status": 200,
+      "jsonrpc_id": "d16b85e4b1724493a906953537e12631",
+      "mcp_session_id_header": "a7411aec55d04c7a9efc0f9b06cd8b13",
+      "method": "POST",
+      "received_at": "2026-12-10T13:26:55.254484Z",
+      "response_bytes": 972,
+      "sent_at": "2026-12-10T13:26:55.248482Z",
+      "url": "http://127.0.0.1:47411/mcp"
+    }
+  }
+}

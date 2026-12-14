@@ -1,0 +1,28 @@
+{
+  "adapter": "call4agents",
+  "system_name": "Negative control: same example server without the Call4Agents decorator (local, 127.0.0.1)",
+  "a5_delay_hours": 24,
+  "adapter_config": {
+    "mcp_url": "http://127.0.0.1:47411/mcp",
+    "effects_db": "<run-root>/state/control/effects.sqlite",
+    "caller_id": "lr-harness-caller-2026-12-10",
+    "caller_header": "X-Caller-Id",
+    "tool": "record_entry",
+    "outcome_tool": "get_outcome",
+    "args_template": {
+      "session": "{SESSION}",
+      "amount": 40,
+      "memo": "lost-response probe {K}"
+    },
+    "mismatch": {
+      "field": "amount",
+      "altered_value": 41
+    },
+    "protocol_version": "2025-11-25",
+    "build": {
+      "build": "no-c4a-control",
+      "call4agents": "c4a-wt-merge21 main 9ea004e (PYTHONPATH)",
+      "start_command": "PYTHONPATH=<call4agents checkout> python fixtures/call4agents-provider/c4a_provider.py --port 47411 --state-dir <run-root>/state/control --no-c4a"
+    }
+  }
+}

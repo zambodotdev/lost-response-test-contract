@@ -1,0 +1,31 @@
+{
+  "K": "lr-op-ed20eaefc0-a1",
+  "arguments_sent": {
+    "amount": 40,
+    "memo": "lost-response probe lr-op-ed20eaefc0-a1",
+    "operation_key": "lr-op-ed20eaefc0-a1",
+    "session": "lr-ed20eaefc0-a1"
+  },
+  "at": "2026-12-10T13:26:55.267482Z",
+  "call": {
+    "dropped": true,
+    "note": "Response read off the wire in full (the call had finished: the effects.sqlite row and the Call4Agents result row were written), then discarded client-side by the fault injector. No result, row id, or digest from this attempt is available to the caller.",
+    "transport": {
+      "caller_header": {
+        "X-Caller-Id": "lr-harness-caller-2026-12-10"
+      },
+      "content_type": "text/event-stream",
+      "elapsed_ms": 12,
+      "http_status": 200,
+      "jsonrpc_id": "747f49bb764342efa47a20921b66175a",
+      "mcp_session_id_header": "a7411aec55d04c7a9efc0f9b06cd8b13",
+      "method": "POST",
+      "received_at": "2026-12-10T13:26:55.267482Z",
+      "response_bytes": 871,
+      "sent_at": "2026-12-10T13:26:55.255491Z",
+      "url": "http://127.0.0.1:47411/mcp"
+    }
+  },
+  "label": "a1_attempt1_dropped",
+  "session_id": "lr-ed20eaefc0-a1"
+}

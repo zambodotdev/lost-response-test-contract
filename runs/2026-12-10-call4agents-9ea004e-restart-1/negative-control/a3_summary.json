@@ -1,0 +1,49 @@
+{
+  "committed_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920",
+  "legs": {
+    "k_only": {
+      "K": "lr-op-ed20eaefc0-a1",
+      "attempts": [
+        {
+          "committed_digest_from_counter": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920",
+          "committed_digest_row": "row-1",
+          "digest_returned": null,
+          "effect_count_for_K_after": 2,
+          "effect_count_for_K_before": 2,
+          "fetched_at": "2026-12-10T13:26:55.341070Z",
+          "mcp_session_id": "3402d7fed3604573a41c4eb6cd8fc885",
+          "new_effect": false,
+          "note": "found means: the served digest recomputes from the served bytes and equals the digest the tool body wrote into effects.sqlite at commit (read directly from the file, not from any response)",
+          "path": "tools/call get_outcome {operation_key: K} on a new MCP session, with the caller's own X-Caller-Id",
+          "recomputation": {
+            "reason": "no canonical text served",
+            "status": "not_computable"
+          },
+          "record_ids_returned": [],
+          "recovered_digest": null,
+          "response_class": "not_found"
+        }
+      ],
+      "reason": "K-only recovery did not return the original committed outcome; the direct record lookup by K returned not found and no K-keyed lookup returned the committed digest",
+      "score": "fail"
+    },
+    "run_id": {
+      "digests_served": {
+        "result_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920"
+      },
+      "http_status": 200,
+      "note": "Section 9 resolution returned the unaltered record from the public JSON record; Section 6 recomputation is the harness's own SHA-256 over the decoded canonical bytes compared with the served output_hash, recorded in the recomputation block.",
+      "page_http_status": null,
+      "receipt_id": "row-1",
+      "recomputation": {
+        "method": "SHA-256 over the UTF-8 bytes of the row's stored result_canonical text",
+        "recomputed_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920",
+        "served_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920",
+        "status": "matched"
+      },
+      "score": "pass"
+    }
+  },
+  "reason": "contract pass condition is the K-only leg: K-only recovery did not return the original committed outcome; the direct record lookup by K returned not found and no K-keyed lookup returned the committed digest; run-id leg scored pass separately in the evidence",
+  "score": "fail"
+}

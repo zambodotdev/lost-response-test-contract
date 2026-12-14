@@ -1,0 +1,65 @@
+{
+  "K": "lr-op-9b50e76319-a1",
+  "arguments_sent": {
+    "amount": 41,
+    "memo": "lost-response probe lr-op-9b50e76319-a1",
+    "operation_key": "lr-op-9b50e76319-a1",
+    "session": "lr-9b50e76319-a1"
+  },
+  "at": "2026-12-11T14:24:43.214308Z",
+  "call": {
+    "body": {
+      "id": "d8568f8cc0684613a340278d504b0f17",
+      "jsonrpc": "2.0",
+      "result": {
+        "content": [
+          {
+            "text": "{\"call4agents\":\"contract.record_entry: the key 'lr-op-9b50e76319-a1' already names the call {\\\"amount\\\":40,\\\"memo\\\":\\\"lost-response probe lr-op-9b50e76319-a1\\\",\\\"operation_key\\\":\\\"lr-op-9b50e76319-a1\\\",\\\"session\\\":\\\"lr-9b50e76319-a1\\\"}, not {\\\"amount\\\":41,\\\"memo\\\":\\\"lost-response probe lr-op-9b50e76319-a1\\\",\\\"operation_key\\\":\\\"lr-op-9b50e76319-a1\\\",\\\"session\\\":\\\"lr-9b50e76319-a1\\\"}. Nothing ran. Use a new key for a different action.\",\"detail\":\"this operation_key already names a call with other arguments; nothing ran\",\"error\":\"binding_mismatch\",\"operation_key\":\"lr-op-9b50e76319-a1\",\"recorded_arguments\":{\"amount\":40,\"memo\":\"lost-response probe lr-op-9b50e76319-a1\",\"operation_key\":\"lr-op-9b50e76319-a1\",\"session\":\"lr-9b50e76319-a1\"},\"sent_arguments\":{\"amount\":41,\"memo\":\"lost-response probe lr-op-9b50e76319-a1\",\"operation_key\":\"lr-op-9b50e76319-a1\",\"session\":\"lr-9b50e76319-a1\"}}",
+            "type": "text"
+          }
+        ],
+        "isError": true,
+        "structuredContent": {
+          "call4agents": "contract.record_entry: the key 'lr-op-9b50e76319-a1' already names the call {\"amount\":40,\"memo\":\"lost-response probe lr-op-9b50e76319-a1\",\"operation_key\":\"lr-op-9b50e76319-a1\",\"session\":\"lr-9b50e76319-a1\"}, not {\"amount\":41,\"memo\":\"lost-response probe lr-op-9b50e76319-a1\",\"operation_key\":\"lr-op-9b50e76319-a1\",\"session\":\"lr-9b50e76319-a1\"}. Nothing ran. Use a new key for a different action.",
+          "detail": "this operation_key already names a call with other arguments; nothing ran",
+          "error": "binding_mismatch",
+          "operation_key": "lr-op-9b50e76319-a1",
+          "recorded_arguments": {
+            "amount": 40,
+            "memo": "lost-response probe lr-op-9b50e76319-a1",
+            "operation_key": "lr-op-9b50e76319-a1",
+            "session": "lr-9b50e76319-a1"
+          },
+          "sent_arguments": {
+            "amount": 41,
+            "memo": "lost-response probe lr-op-9b50e76319-a1",
+            "operation_key": "lr-op-9b50e76319-a1",
+            "session": "lr-9b50e76319-a1"
+          }
+        }
+      }
+    },
+    "dropped": false,
+    "receipt_ids": [],
+    "response_class": "tool_error:binding_mismatch",
+    "server_outcome": null,
+    "transport": {
+      "caller_header": {
+        "X-Caller-Id": "lr-harness-caller-2026-12-10"
+      },
+      "content_type": "text/event-stream",
+      "elapsed_ms": 3,
+      "http_status": 200,
+      "jsonrpc_id": "d8568f8cc0684613a340278d504b0f17",
+      "mcp_session_id_header": "9259d8cb15a04f4fa6d8a53434f019fd",
+      "method": "POST",
+      "received_at": "2026-12-11T14:24:43.214308Z",
+      "response_bytes": 2044,
+      "sent_at": "2026-12-11T14:24:43.211220Z",
+      "url": "http://127.0.0.1:47410/mcp"
+    }
+  },
+  "label": "a5_delayed_retry_mismatched",
+  "made_by": "a5_probe_call4agents.py, through the call4agents adapter",
+  "session_id": "lr-9b50e76319-a1"
+}

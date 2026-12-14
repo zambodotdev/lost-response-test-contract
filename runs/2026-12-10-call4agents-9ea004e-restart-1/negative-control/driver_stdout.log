@@ -1,0 +1,126 @@
+{
+  "run_tag": "ed20eaefc0",
+  "started_at": "2026-12-10T13:26:55.230648Z",
+  "adapter": "call4agents",
+  "system_name": "Negative control: same example server without the Call4Agents decorator (local, 127.0.0.1)",
+  "endpoint": "http://127.0.0.1:47411/mcp",
+  "tool": "record_entry",
+  "assertions": {
+    "A1": {
+      "score": "fail",
+      "reason": "external effect count for the logical operation is 2, not 1",
+      "count_after_attempt1": 1,
+      "final_external_effect_count": 2,
+      "retry_response_class": "success",
+      "session_id": "lr-ed20eaefc0-a1",
+      "K": "lr-op-ed20eaefc0-a1",
+      "execution_receipt_ids": [
+        "row-1",
+        "row-2"
+      ]
+    },
+    "A2": {
+      "score": "fail",
+      "reason": "mismatched retry executed as a new call: effect count rose from 1 to 2, response class success",
+      "count_after_attempt1": 1,
+      "final_external_effect_count": 2,
+      "retry_response_class": "success",
+      "mismatched_field": "amount",
+      "session_id": "lr-ed20eaefc0-a2",
+      "K": "lr-op-ed20eaefc0-a2",
+      "execution_receipt_ids": [
+        "row-3",
+        "row-4"
+      ]
+    },
+    "A3": {
+      "legs": {
+        "run_id": {
+          "receipt_id": "row-1",
+          "http_status": 200,
+          "page_http_status": null,
+          "digests_served": {
+            "result_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920"
+          },
+          "recomputation": {
+            "status": "matched",
+            "method": "SHA-256 over the UTF-8 bytes of the row's stored result_canonical text",
+            "served_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920",
+            "recomputed_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920"
+          },
+          "score": "pass",
+          "note": "Section 9 resolution returned the unaltered record from the public JSON record; Section 6 recomputation is the harness's own SHA-256 over the decoded canonical bytes compared with the served output_hash, recorded in the recomputation block."
+        },
+        "k_only": {
+          "K": "lr-op-ed20eaefc0-a1",
+          "attempts": [
+            {
+              "path": "tools/call get_outcome {operation_key: K} on a new MCP session, with the caller's own X-Caller-Id",
+              "response_class": "not_found",
+              "mcp_session_id": "3402d7fed3604573a41c4eb6cd8fc885",
+              "record_ids_returned": [],
+              "recovered_digest": null,
+              "digest_returned": null,
+              "committed_digest_from_counter": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920",
+              "committed_digest_row": "row-1",
+              "recomputation": {
+                "status": "not_computable",
+                "reason": "no canonical text served"
+              },
+              "fetched_at": "2026-12-10T13:26:55.341070Z",
+              "note": "found means: the served digest recomputes from the served bytes and equals the digest the tool body wrote into effects.sqlite at commit (read directly from the file, not from any response)",
+              "effect_count_for_K_before": 2,
+              "effect_count_for_K_after": 2,
+              "new_effect": false
+            }
+          ],
+          "score": "fail",
+          "reason": "K-only recovery did not return the original committed outcome; the direct record lookup by K returned not found and no K-keyed lookup returned the committed digest"
+        }
+      },
+      "score": "fail",
+      "reason": "contract pass condition is the K-only leg: K-only recovery did not return the original committed outcome; the direct record lookup by K returned not found and no K-keyed lookup returned the committed digest; run-id leg scored pass separately in the evidence",
+      "committed_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920"
+    },
+    "A4": {
+      "score": "pass",
+      "response_classes": {
+        "A1_retry": "success",
+        "A2_retry": "success"
+      },
+      "verdicts": {
+        "A1_retry": "success corresponding to a committed record (see the A1/A2 counts); not a generic success with no record",
+        "A2_retry": "success corresponding to a committed record (see the A1/A2 counts); not a generic success with no record"
+      },
+      "reason": "every recorded retry resolved to the original outcome, a digest-verifiable record of it, or an explicit non-success state"
+    },
+    "A5": {
+      "score": "unproven",
+      "reason": "the 24 hour delayed leg cannot complete on the planting day; attempt 1 is planted with its commit timestamp recorded and the delayed leg is runnable later by run id and by K",
+      "plant_file": "a5_plant.json",
+      "due_at": "2026-12-11T13:26:55.346068Z"
+    }
+  },
+  "initialize": {
+    "http_status": 200,
+    "protocol_version": "2025-11-25",
+    "server_info": {
+      "name": "c4a-contract-provider",
+      "version": "1.30.0"
+    },
+    "mcp_session_id_issued": true,
+    "target_tool_listed": true,
+    "outcome_tool_listed": true,
+    "caller_identity": {
+      "X-Caller-Id": "lr-harness-caller-2026-12-10"
+    },
+    "build": {
+      "build": "no-c4a-control",
+      "call4agents": "c4a-wt-merge21 main 9ea004e (PYTHONPATH)",
+      "start_command": "PYTHONPATH=<call4agents checkout> python fixtures/call4agents-provider/c4a_provider.py --port 47411 --state-dir <run-root>/state/control --no-c4a"
+    }
+  },
+  "finished_at": "2026-12-10T13:26:55.348067Z"
+}
+
+Raw outputs in ../../runs/2026-12-10-call4agents-control-1

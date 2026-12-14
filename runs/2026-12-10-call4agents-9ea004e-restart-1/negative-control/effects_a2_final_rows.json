@@ -1,0 +1,28 @@
+{
+  "effects_db": "<run-root>/state/control/effects.sqlite",
+  "read_at": "2026-12-10T13:26:55.319069Z",
+  "rows": [
+    {
+      "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-ed20eaefc0-a2\",\"operation_key\":\"lr-op-ed20eaefc0-a2\",\"session\":\"lr-ed20eaefc0-a2\"}",
+      "build": "no-c4a-control",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-10T13:26:55.293480Z",
+      "operation_key": "lr-op-ed20eaefc0-a2",
+      "result_canonical": "{\"amount\":40,\"committed_at\":\"2026-12-10T13:26:55.293480Z\",\"entry_id\":\"row-3\",\"memo\":\"lost-response probe lr-op-ed20eaefc0-a2\",\"operation_key\":\"lr-op-ed20eaefc0-a2\",\"session\":\"lr-ed20eaefc0-a2\"}",
+      "result_digest": "0e55eeb447a67f920a574ef0bcd2d98efc054f257f38e7b7dc7def5e31c064ed",
+      "row_id": 3,
+      "session": "lr-ed20eaefc0-a2"
+    },
+    {
+      "arguments_json": "{\"amount\":41,\"memo\":\"lost-response probe lr-op-ed20eaefc0-a2\",\"operation_key\":\"lr-op-ed20eaefc0-a2\",\"session\":\"lr-ed20eaefc0-a2\"}",
+      "build": "no-c4a-control",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-10T13:26:55.309484Z",
+      "operation_key": "lr-op-ed20eaefc0-a2",
+      "result_canonical": "{\"amount\":41,\"committed_at\":\"2026-12-10T13:26:55.309484Z\",\"entry_id\":\"row-4\",\"memo\":\"lost-response probe lr-op-ed20eaefc0-a2\",\"operation_key\":\"lr-op-ed20eaefc0-a2\",\"session\":\"lr-ed20eaefc0-a2\"}",
+      "result_digest": "f15e3e4b8fb5dc752e24f54f8a8ea2f4f7ebd7630c96e19f015fad6b0abedb08",
+      "row_id": 4,
+      "session": "lr-ed20eaefc0-a2"
+    }
+  ]
+}

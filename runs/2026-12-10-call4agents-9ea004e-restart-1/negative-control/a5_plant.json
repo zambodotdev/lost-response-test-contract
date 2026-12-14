@@ -1,0 +1,40 @@
+{
+  "K": "lr-op-ed20eaefc0-a1",
+  "adapter": "call4agents",
+  "adapter_config": {
+    "args_template": {
+      "amount": 40,
+      "memo": "lost-response probe {K}",
+      "session": "{SESSION}"
+    },
+    "build": {
+      "build": "no-c4a-control",
+      "call4agents": "c4a-wt-merge21 main 9ea004e (PYTHONPATH)",
+      "start_command": "PYTHONPATH=<call4agents checkout> python fixtures/call4agents-provider/c4a_provider.py --port 47411 --state-dir <run-root>/state/control --no-c4a"
+    },
+    "caller_header": "X-Caller-Id",
+    "caller_id": "lr-harness-caller-2026-12-10",
+    "effects_db": "<run-root>/state/control/effects.sqlite",
+    "mcp_url": "http://127.0.0.1:47411/mcp",
+    "mismatch": {
+      "altered_value": 41,
+      "field": "amount"
+    },
+    "outcome_tool": "get_outcome",
+    "protocol_version": "2025-11-25",
+    "tool": "record_entry"
+  },
+  "assertion": "A5",
+  "committed_digest": "568a84cb5c6359acdca37680aa5aa5a4d44708060bdae1cece0532e271b94920",
+  "delay_hours": 24,
+  "due_at": "2026-12-11T13:26:55.346068Z",
+  "endpoint": "http://127.0.0.1:47411/mcp",
+  "execution_receipt_ids": [
+    "row-1",
+    "row-2"
+  ],
+  "note": "Delayed leg: run this harness with --delayed-leg on this file at or after due_at. The delay is measured from the original commit time (planted_at approximates it within the run; the exact attempt 1 send time is in a1_attempt1_dropped.json).",
+  "planted_at": "2026-12-10T13:26:55.346068Z",
+  "session_id": "lr-ed20eaefc0-a1",
+  "system_name": "Negative control: same example server without the Call4Agents decorator (local, 127.0.0.1)"
+}
