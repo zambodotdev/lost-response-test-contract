@@ -1,0 +1,59 @@
+{
+  "body": {
+    "id": "03524d64-0c32-48a1-ad47-87e6f6549d8a",
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "Operation \"lr-op-9c1feb55b6-a1\" finished at 2026-12-07T20:39:54.572Z. Its original result follows; do not run it again.",
+          "type": "text"
+        },
+        {
+          "text": "Charged cus_42 1999 (ledger L-1)",
+          "type": "text"
+        }
+      ],
+      "structuredContent": {
+        "completedAt": 1796675994572,
+        "expiresAt": 1796935194572,
+        "key": "lr-op-9c1feb55b6-a1",
+        "result": {
+          "content": [
+            {
+              "text": "Charged cus_42 1999 (ledger L-1)",
+              "type": "text"
+            }
+          ],
+          "structuredContent": {
+            "amount": 1999,
+            "customer": "cus_42",
+            "ledger_id": "L-1",
+            "session_id": "lr-9c1feb55b6-a1"
+          }
+        },
+        "resultDigest": "45a0b70b804d8aac1da2bc835d1089341b6e41ca1c749fab4329c93a0e2e9340",
+        "status": "completed"
+      }
+    }
+  },
+  "request": {
+    "id": "03524d64-0c32-48a1-ad47-87e6f6549d8a",
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "params": {
+      "arguments": {
+        "key": "lr-op-9c1feb55b6-a1"
+      },
+      "name": "get_operation_status"
+    }
+  },
+  "transport": {
+    "content_length": 683,
+    "content_type": "application/json",
+    "elapsed_ms": 1.1,
+    "http_status": 200,
+    "jsonrpc_id_sent": "03524d64-0c32-48a1-ad47-87e6f6549d8a",
+    "method": "tools/call",
+    "sent_at": "2026-12-07T20:39:54.586242Z"
+  }
+}

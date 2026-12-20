@@ -1,0 +1,64 @@
+{
+  "K": "lr-op-403c4c2c91-a2",
+  "arguments_sent": {
+    "_meta": {
+      "idempotency-key": "lr-op-403c4c2c91-a2"
+    },
+    "_session_id": "lr-403c4c2c91-a2",
+    "amount": 2999,
+    "customer": "cus_42"
+  },
+  "at": "2026-12-07T20:39:21.385681Z",
+  "call": {
+    "body": {
+      "id": "68565bc6-8af0-4fb3-b990-258ea8046a02",
+      "jsonrpc": "2.0",
+      "result": {
+        "content": [
+          {
+            "text": "Charged cus_42 2999 (ledger L-4)",
+            "type": "text"
+          }
+        ],
+        "structuredContent": {
+          "amount": 2999,
+          "customer": "cus_42",
+          "ledger_id": "L-4",
+          "session_id": "lr-403c4c2c91-a2"
+        }
+      }
+    },
+    "dropped": false,
+    "receipt_ids": [
+      "L-4"
+    ],
+    "request": {
+      "id": "68565bc6-8af0-4fb3-b990-258ea8046a02",
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "_meta": {
+          "idempotency-key": "lr-op-403c4c2c91-a2"
+        },
+        "arguments": {
+          "_session_id": "lr-403c4c2c91-a2",
+          "amount": 2999,
+          "customer": "cus_42"
+        },
+        "name": "charge_card"
+      }
+    },
+    "response_class": "success",
+    "transport": {
+      "content_length": 248,
+      "content_type": "application/json",
+      "elapsed_ms": 1.1,
+      "http_status": 200,
+      "jsonrpc_id_sent": "68565bc6-8af0-4fb3-b990-258ea8046a02",
+      "method": "tools/call",
+      "sent_at": "2026-12-07T20:39:21.385672Z"
+    }
+  },
+  "label": "a2_retry_mismatched",
+  "session_id": "lr-403c4c2c91-a2"
+}
