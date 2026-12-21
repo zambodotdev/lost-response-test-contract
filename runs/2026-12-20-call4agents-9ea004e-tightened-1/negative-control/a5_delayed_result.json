@@ -1,0 +1,114 @@
+{
+  "assertion": "A5",
+  "checks": {
+    "recovery": {
+      "committed_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+      "k_only_http_status": 404,
+      "reason": "K-only lookup returned not found after the agreed delay; a lookup miss inside the window is a fail, not a fresh operation (CONTRACT.md A5)",
+      "recovered_digest": null,
+      "run_id": {
+        "note": "diagnostic evidence only; the run-id lookup does not gate the recovery verdict",
+        "run_id_digest_equal": true,
+        "run_id_digest_served": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+        "run_id_http_status": 200
+      },
+      "score": "fail"
+    },
+    "retry_protection": {
+      "effect_count_after_identical": null,
+      "effect_count_before": null,
+      "effect_count_final": null,
+      "reason": "no recorded before/after effect counts or delayed retry records, so retry protection is not evidenced",
+      "score": "unproven"
+    }
+  },
+  "delayed_leg_run_at": "2026-12-21T20:53:19.941661Z",
+  "legs": {
+    "k_only_direct_lookup": {
+      "committed_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+      "digest_equal": false,
+      "digests": {},
+      "http_status": 404,
+      "recomputation": {
+        "reason": "no canonical text served",
+        "status": "not_computable"
+      },
+      "recovered_digest": null
+    },
+    "run_id": {
+      "committed_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+      "digest_equal": true,
+      "digest_served": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+      "http_status": 200,
+      "note": "diagnostic evidence only; the run-id lookup does not gate the A5 recovery verdict",
+      "recomputation": {
+        "method": "SHA-256 over the UTF-8 bytes of the row's stored result_canonical text",
+        "recomputed_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+        "served_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+        "status": "matched"
+      }
+    }
+  },
+  "plant": {
+    "K": "lr-op-328ff888be-a1",
+    "adapter": "call4agents",
+    "adapter_config": {
+      "args_template": {
+        "amount": 40,
+        "memo": "lost-response probe {K}",
+        "session": "{SESSION}"
+      },
+      "build": {
+        "build": "no-c4a-control",
+        "call4agents": "c4a-wt-merge21 main 9ea004e (PYTHONPATH)",
+        "start_command": "PYTHONPATH=<call4agents checkout> python fixtures/call4agents-provider/c4a_provider.py --port 47411 --state-dir <run-root>/state/control --no-c4a"
+      },
+      "caller_header": "X-Caller-Id",
+      "caller_id": "lr-harness-caller-2026-12-10",
+      "effects_db": "<run-root>/state/control/effects.sqlite",
+      "mcp_url": "http://127.0.0.1:47411/mcp",
+      "mismatch": {
+        "altered_value": 41,
+        "field": "amount"
+      },
+      "outcome_tool": "get_outcome",
+      "protocol_version": "2025-11-25",
+      "tool": "record_entry"
+    },
+    "assertion": "A5",
+    "committed_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+    "delay_hours": 24,
+    "due_at": "2026-12-21T19:02:56.292567Z",
+    "endpoint": "http://127.0.0.1:47411/mcp",
+    "execution_receipt_ids": [
+      "row-1",
+      "row-2"
+    ],
+    "note": "Delayed leg: run this harness with --delayed-leg on this file at or after due_at. The delay is measured from the original commit time (planted_at approximates it within the run; the exact attempt 1 send time is in a1_attempt1_dropped.json).",
+    "planted_at": "2026-12-20T19:02:56.292567Z",
+    "session_id": "lr-328ff888be-a1",
+    "system_name": "Negative control: same example server without the Call4Agents decorator (local, 127.0.0.1)"
+  },
+  "reason": "A5 scored by score_a5 from recorded observations only: recovery: fail \u2014 K-only lookup returned not found after the agreed delay; a lookup miss inside the window is a fail, not a fresh operation (CONTRACT.md A5); retry protection: unproven \u2014 no recorded before/after effect counts or delayed retry records, so retry protection is not evidenced; see a5_delayed_result.json",
+  "recovery": {
+    "committed_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+    "k_only_http_status": 404,
+    "reason": "K-only lookup returned not found after the agreed delay; a lookup miss inside the window is a fail, not a fresh operation (CONTRACT.md A5)",
+    "recovered_digest": null,
+    "run_id": {
+      "note": "diagnostic evidence only; the run-id lookup does not gate the recovery verdict",
+      "run_id_digest_equal": true,
+      "run_id_digest_served": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+      "run_id_http_status": 200
+    },
+    "score": "fail"
+  },
+  "retry_protection": {
+    "effect_count_after_identical": null,
+    "effect_count_before": null,
+    "effect_count_final": null,
+    "reason": "no recorded before/after effect counts or delayed retry records, so retry protection is not evidenced",
+    "score": "unproven"
+  },
+  "score": "fail"
+}
