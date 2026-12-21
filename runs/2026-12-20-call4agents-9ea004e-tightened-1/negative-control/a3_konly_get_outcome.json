@@ -1,0 +1,145 @@
+{
+  "attempt": {
+    "committed_digest_from_counter": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+    "committed_digest_row": "row-1",
+    "digest_returned": null,
+    "effect_count_for_K_after": 2,
+    "effect_count_for_K_before": 2,
+    "fetched_at": "2026-12-20T19:02:56.287072Z",
+    "mcp_session_id": "f1e2f8296bde4f2aae6cb04a8e3b3d82",
+    "new_effect": false,
+    "note": "found means: the served digest recomputes from the served bytes and equals the digest the tool body wrote into effects.sqlite at commit (read directly from the file, not from any response)",
+    "path": "tools/call get_outcome {operation_key: K} on a new MCP session, with the caller's own X-Caller-Id",
+    "recomputation": {
+      "reason": "no canonical text served",
+      "status": "not_computable"
+    },
+    "record_ids_returned": [],
+    "recovered_digest": null,
+    "response_class": "not_found"
+  },
+  "body": {
+    "id": "15c0b00c2b464fbaa8691c5cc862c45d",
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\"detail\":\"this build keeps no record by operation_key (no Call4Agents)\",\"error\":\"not_found\",\"found\":false,\"operation_key\":\"lr-op-328ff888be-a1\"}",
+          "type": "text"
+        }
+      ],
+      "isError": true,
+      "structuredContent": {
+        "detail": "this build keeps no record by operation_key (no Call4Agents)",
+        "error": "not_found",
+        "found": false,
+        "operation_key": "lr-op-328ff888be-a1"
+      }
+    }
+  },
+  "initialize": {
+    "initialize": {
+      "body": {
+        "id": "d2c9fe8672da4003acc738d938ae45f2",
+        "jsonrpc": "2.0",
+        "result": {
+          "capabilities": {
+            "experimental": {},
+            "prompts": {
+              "listChanged": false
+            },
+            "resources": {
+              "listChanged": false,
+              "subscribe": false
+            },
+            "tools": {
+              "listChanged": false
+            }
+          },
+          "instructions": "Example server for the lost-response test contract. Send X-Caller-Id on every request.",
+          "protocolVersion": "2025-11-25",
+          "serverInfo": {
+            "name": "c4a-contract-provider",
+            "version": "1.30.0"
+          }
+        }
+      },
+      "request": {
+        "id": "d2c9fe8672da4003acc738d938ae45f2",
+        "jsonrpc": "2.0",
+        "method": "initialize",
+        "params": {
+          "capabilities": {},
+          "clientInfo": {
+            "name": "lost-response-harness",
+            "version": "1.0.0"
+          },
+          "protocolVersion": "2025-11-25"
+        }
+      },
+      "transport": {
+        "caller_header": {
+          "X-Caller-Id": "lr-harness-caller-2026-12-10"
+        },
+        "content_type": "text/event-stream",
+        "elapsed_ms": 20,
+        "http_status": 200,
+        "jsonrpc_id": "d2c9fe8672da4003acc738d938ae45f2",
+        "mcp_session_id_header": "f1e2f8296bde4f2aae6cb04a8e3b3d82",
+        "method": "POST",
+        "received_at": "2026-12-20T19:02:56.276887Z",
+        "response_bytes": 443,
+        "sent_at": "2026-12-20T19:02:56.257335Z",
+        "url": "http://127.0.0.1:47411/mcp"
+      }
+    },
+    "notifications_initialized": {
+      "body_text": "",
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "notifications/initialized"
+      },
+      "transport": {
+        "caller_header": {
+          "X-Caller-Id": "lr-harness-caller-2026-12-10"
+        },
+        "content_type": "application/json",
+        "elapsed_ms": 5,
+        "http_status": 202,
+        "jsonrpc_id": null,
+        "mcp_session_id_header": "f1e2f8296bde4f2aae6cb04a8e3b3d82",
+        "method": "POST",
+        "received_at": "2026-12-20T19:02:56.281431Z",
+        "response_bytes": 0,
+        "sent_at": "2026-12-20T19:02:56.276887Z",
+        "url": "http://127.0.0.1:47411/mcp"
+      }
+    }
+  },
+  "request": {
+    "id": "15c0b00c2b464fbaa8691c5cc862c45d",
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "params": {
+      "arguments": {
+        "operation_key": "lr-op-328ff888be-a1"
+      },
+      "name": "get_outcome"
+    }
+  },
+  "transport": {
+    "caller_header": {
+      "X-Caller-Id": "lr-harness-caller-2026-12-10"
+    },
+    "content_type": "text/event-stream",
+    "elapsed_ms": 6,
+    "http_status": 200,
+    "jsonrpc_id": "15c0b00c2b464fbaa8691c5cc862c45d",
+    "mcp_session_id_header": "f1e2f8296bde4f2aae6cb04a8e3b3d82",
+    "method": "POST",
+    "received_at": "2026-12-20T19:02:56.287072Z",
+    "response_bytes": 472,
+    "sent_at": "2026-12-20T19:02:56.281431Z",
+    "url": "http://127.0.0.1:47411/mcp"
+  }
+}

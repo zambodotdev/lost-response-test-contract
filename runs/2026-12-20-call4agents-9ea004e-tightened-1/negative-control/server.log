@@ -1,0 +1,33 @@
+{"mcp_url": "http://127.0.0.1:47411/mcp", "build": "no-c4a-control", "effects_db": "<run-root>\\state\\control\\effects.sqlite", "c4a_ledger": null, "c4a_tool_name": null, "python": "3.12.10", "mcp_version": "1.30.0"}
+INFO:     Started server process [2300]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:47411 (Press CTRL+C to quit)
+Created new transport with session ID: 074c8384f1824f2093401a91a22e3465
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+Created new transport with session ID: f1e2f8296bde4f2aae6cb04a8e3b3d82
+INFO:     127.0.0.1:57268 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57268 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:57268 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+Session 074c8384f1824f2093401a91a22e3465 idle timeout
+Terminating session: 074c8384f1824f2093401a91a22e3465
+Session f1e2f8296bde4f2aae6cb04a8e3b3d82 idle timeout
+Terminating session: f1e2f8296bde4f2aae6cb04a8e3b3d82
+Created new transport with session ID: ccf96bbcbc054c59ad5d602ae0a03240
+INFO:     127.0.0.1:56445 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56445 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:56445 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest

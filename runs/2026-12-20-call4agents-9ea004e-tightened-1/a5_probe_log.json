@@ -1,0 +1,11 @@
+{
+  "count_after_identical": 1,
+  "count_before": 1,
+  "count_final": 1,
+  "finished_at": "2026-12-21T20:53:10.754624Z",
+  "identical_class": "success",
+  "mismatched_class": "tool_error:binding_mismatch",
+  "plant": "<run-root>/runs/2026-12-20-call4agents-9ea004e-tightened/a5_plant.json",
+  "probe": "a5_probe_call4agents.py",
+  "started_at": "2026-12-21T20:53:10.730482Z"
+}

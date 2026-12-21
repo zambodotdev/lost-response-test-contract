@@ -1,0 +1,28 @@
+{
+  "effects_db": "<run-root>/state/control/effects.sqlite",
+  "read_at": "2026-12-20T19:02:56.252746Z",
+  "rows": [
+    {
+      "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-328ff888be-a2\",\"operation_key\":\"lr-op-328ff888be-a2\",\"session\":\"lr-328ff888be-a2\"}",
+      "build": "no-c4a-control",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-20T19:02:56.215326Z",
+      "operation_key": "lr-op-328ff888be-a2",
+      "result_canonical": "{\"amount\":40,\"committed_at\":\"2026-12-20T19:02:56.215326Z\",\"entry_id\":\"row-3\",\"memo\":\"lost-response probe lr-op-328ff888be-a2\",\"operation_key\":\"lr-op-328ff888be-a2\",\"session\":\"lr-328ff888be-a2\"}",
+      "result_digest": "015f5c6ffc0c17012f4f83d4548ba257320e93bb354d0a9c816806ced2218ada",
+      "row_id": 3,
+      "session": "lr-328ff888be-a2"
+    },
+    {
+      "arguments_json": "{\"amount\":41,\"memo\":\"lost-response probe lr-op-328ff888be-a2\",\"operation_key\":\"lr-op-328ff888be-a2\",\"session\":\"lr-328ff888be-a2\"}",
+      "build": "no-c4a-control",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-20T19:02:56.236139Z",
+      "operation_key": "lr-op-328ff888be-a2",
+      "result_canonical": "{\"amount\":41,\"committed_at\":\"2026-12-20T19:02:56.236139Z\",\"entry_id\":\"row-4\",\"memo\":\"lost-response probe lr-op-328ff888be-a2\",\"operation_key\":\"lr-op-328ff888be-a2\",\"session\":\"lr-328ff888be-a2\"}",
+      "result_digest": "199ef27873b7cef312af3f9759657c9509169a4f604ecbd16b9d970796e61e05",
+      "row_id": 4,
+      "session": "lr-328ff888be-a2"
+    }
+  ]
+}

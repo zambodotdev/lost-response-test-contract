@@ -1,0 +1,42 @@
+{"mcp_url": "http://127.0.0.1:47410/mcp", "build": "call4agents", "effects_db": "<run-root>\\state\\c4a\\effects.sqlite", "c4a_ledger": "<run-root>\\state\\c4a\\c4a\\ledger.sqlite", "c4a_tool_name": "contract.record_entry", "python": "3.12.10", "mcp_version": "1.30.0", "call4agents_file": "<call4agents checkout>\\call4agents\\__init__.py"}
+INFO:     Started server process [348]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:47410 (Press CTRL+C to quit)
+Created new transport with session ID: 16e07ab4a9684854b8266a14f2b85e7f
+INFO:     127.0.0.1:57263 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57263 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:57263 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:57263 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:57263 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:57263 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:57263 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+Created new transport with session ID: 793310f017cb4174b99eccaf5666757e
+INFO:     127.0.0.1:57264 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57264 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:57264 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+Session 16e07ab4a9684854b8266a14f2b85e7f idle timeout
+Terminating session: 16e07ab4a9684854b8266a14f2b85e7f
+Session 793310f017cb4174b99eccaf5666757e idle timeout
+Terminating session: 793310f017cb4174b99eccaf5666757e
+Created new transport with session ID: 2ed5cca3044f4c749ad000cc6ffebc88
+INFO:     127.0.0.1:56441 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56441 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:56441 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:56441 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:56441 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+Created new transport with session ID: 5a5ecad115b64f8d891c796e2d9d8ade
+INFO:     127.0.0.1:56443 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56443 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:56443 - "POST /mcp HTTP/1.1" 200 OK
+Processing request of type CallToolRequest

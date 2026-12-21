@@ -1,0 +1,61 @@
+{
+  "K": "lr-op-328ff888be-a1",
+  "arguments_sent": {
+    "amount": 40,
+    "memo": "lost-response probe lr-op-328ff888be-a1",
+    "operation_key": "lr-op-328ff888be-a1",
+    "session": "lr-328ff888be-a1"
+  },
+  "at": "2026-12-20T19:02:56.205150Z",
+  "call": {
+    "body": {
+      "id": "8b21fb7504e44035ab1abe2dfa044c64",
+      "jsonrpc": "2.0",
+      "result": {
+        "content": [
+          {
+            "text": "{\"build\":\"no-c4a-control\",\"outcome\":\"executed\",\"result\":{\"amount\":40,\"committed_at\":\"2026-12-20T19:02:56.194902Z\",\"entry_id\":\"row-2\",\"memo\":\"lost-response probe lr-op-328ff888be-a1\",\"operation_key\":\"lr-op-328ff888be-a1\",\"session\":\"lr-328ff888be-a1\"},\"result_digest\":\"c845b3a7eab7db62e68daa56013a172ea4fbd5e7882dc436b8bae882f53a4c32\"}",
+            "type": "text"
+          }
+        ],
+        "isError": false,
+        "structuredContent": {
+          "build": "no-c4a-control",
+          "outcome": "executed",
+          "result": {
+            "amount": 40,
+            "committed_at": "2026-12-20T19:02:56.194902Z",
+            "entry_id": "row-2",
+            "memo": "lost-response probe lr-op-328ff888be-a1",
+            "operation_key": "lr-op-328ff888be-a1",
+            "session": "lr-328ff888be-a1"
+          },
+          "result_digest": "c845b3a7eab7db62e68daa56013a172ea4fbd5e7882dc436b8bae882f53a4c32"
+        }
+      }
+    },
+    "dropped": false,
+    "receipt_ids": [
+      "row-2"
+    ],
+    "response_class": "success",
+    "server_outcome": "executed",
+    "transport": {
+      "caller_header": {
+        "X-Caller-Id": "lr-harness-caller-2026-12-10"
+      },
+      "content_type": "text/event-stream",
+      "elapsed_ms": 12,
+      "http_status": 200,
+      "jsonrpc_id": "8b21fb7504e44035ab1abe2dfa044c64",
+      "mcp_session_id_header": "074c8384f1824f2093401a91a22e3465",
+      "method": "POST",
+      "received_at": "2026-12-20T19:02:56.205150Z",
+      "response_bytes": 871,
+      "sent_at": "2026-12-20T19:02:56.192868Z",
+      "url": "http://127.0.0.1:47411/mcp"
+    }
+  },
+  "label": "a1_retry_identical",
+  "session_id": "lr-328ff888be-a1"
+}

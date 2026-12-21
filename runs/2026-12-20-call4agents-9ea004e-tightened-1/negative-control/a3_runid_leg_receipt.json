@@ -1,0 +1,27 @@
+{
+  "digests": {
+    "result_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3"
+  },
+  "fetched_at": "2026-12-20T19:02:56.255271Z",
+  "http_status": 200,
+  "recomputation": {
+    "method": "SHA-256 over the UTF-8 bytes of the row's stored result_canonical text",
+    "recomputed_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+    "served_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+    "status": "matched"
+  },
+  "record_id": "row-1",
+  "record_json": {
+    "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-328ff888be-a1\",\"operation_key\":\"lr-op-328ff888be-a1\",\"session\":\"lr-328ff888be-a1\"}",
+    "build": "no-c4a-control",
+    "caller": "lr-harness-caller-2026-12-10",
+    "committed_at": "2026-12-20T19:02:56.174517Z",
+    "operation_key": "lr-op-328ff888be-a1",
+    "result_canonical": "{\"amount\":40,\"committed_at\":\"2026-12-20T19:02:56.174517Z\",\"entry_id\":\"row-1\",\"memo\":\"lost-response probe lr-op-328ff888be-a1\",\"operation_key\":\"lr-op-328ff888be-a1\",\"session\":\"lr-328ff888be-a1\"}",
+    "result_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+    "row_id": 1,
+    "session": "lr-328ff888be-a1"
+  },
+  "source": "<run-root>/state/control/effects.sqlite",
+  "status_note": "read directly from effects.sqlite; 200 means the row exists"
+}

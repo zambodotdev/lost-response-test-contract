@@ -1,0 +1,43 @@
+{
+  "K": "lr-op-328ff888be-a1",
+  "at": "2026-12-20T19:02:56.205150Z",
+  "attributed_records": [
+    {
+      "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-328ff888be-a1\",\"operation_key\":\"lr-op-328ff888be-a1\",\"session\":\"lr-328ff888be-a1\"}",
+      "build": "no-c4a-control",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-20T19:02:56.174517Z",
+      "counted_as_execution": true,
+      "key_is_K": true,
+      "operation_key": "lr-op-328ff888be-a1",
+      "record_id": "row-1",
+      "result_digest": "f7f243bbd8272994fcbe2cccf2a27e7adc451bb39e1a2f29615f15b91dc56ae3",
+      "session": "lr-328ff888be-a1",
+      "session_matches": true
+    },
+    {
+      "arguments_json": "{\"amount\":40,\"memo\":\"lost-response probe lr-op-328ff888be-a1\",\"operation_key\":\"lr-op-328ff888be-a1\",\"session\":\"lr-328ff888be-a1\"}",
+      "build": "no-c4a-control",
+      "caller": "lr-harness-caller-2026-12-10",
+      "committed_at": "2026-12-20T19:02:56.194902Z",
+      "counted_as_execution": true,
+      "key_is_K": true,
+      "operation_key": "lr-op-328ff888be-a1",
+      "record_id": "row-2",
+      "result_digest": "c845b3a7eab7db62e68daa56013a172ea4fbd5e7882dc436b8bae882f53a4c32",
+      "session": "lr-328ff888be-a1",
+      "session_matches": true
+    }
+  ],
+  "effects_db": "<run-root>/state/control/effects.sqlite",
+  "execution_record_ids": [
+    "row-1",
+    "row-2"
+  ],
+  "external_effect_count": 2,
+  "label": "a1_final",
+  "method": "SELECT * FROM effects WHERE operation_key = K on the external effect ledger effects.sqlite, read directly with sqlite3 in read-only mode (not through MCP, not through Call4Agents); each row whose session is the run-scoped session identity is one committed execution of record_entry for the operation",
+  "refusal_records": [],
+  "refusal_records_note": "the server writes no effects row for a refused call; Call4Agents refuses a KeyConflict before writing anything",
+  "session_id": "lr-328ff888be-a1"
+}
